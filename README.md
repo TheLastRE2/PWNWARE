@@ -6,7 +6,7 @@
 
 <img src="docs/screenshots/re2-bof.png" alt="PWNWARE re2 debugger stepping through a stack overflow scenario until EIP enters admin_shell" width="820">
 
-**PWNWARE** is a **COAL project**, **stack-based VM**, **x86 debugger**, and **assembly learning tool** in one: a 32-bit MASM + Irvine32 educational stack virtual machine and memory-safety debugger, paired with **pwnware**, a multi-pane x86 CPU & memory debugger with a browser-based web UI.
+**PWNWARE** is a **COAL project**, **stack-based VM**, **debugger**, and **assembly learning tool** in one: a 32-bit MASM + Irvine32 educational stack virtual machine and memory-safety debugger, paired with **pwnware**, a multi-pane x86 CPU & memory debugger with a browser-based web UI.
 
 More than a simulator, PWNWARE is an **exploit-learning lab** built around its `re2` mode. It compiles deliberately vulnerable C/C++ teaching targets into VM bytecode, then lets you step them line by line, watch registers and stack frames change, inspect heap chunk headers and aliasing, and toggle real mitigations (**NX**, **ASLR**, **CANARY**, **BOUNDS**) to see exactly what stops each exploit class.
 
