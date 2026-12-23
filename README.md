@@ -1,6 +1,12 @@
 # PWNWARE
 
-**PWNWARE-ASM** is a 32-bit MASM + Irvine32 educational stack virtual machine and memory-safety debugger, paired with **pwnware**: a multi-pane x86 CPU & memory debugger with a browser-based web UI.
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![Platform: Windows / MASM x86](https://img.shields.io/badge/platform-Windows%20%7C%20MASM%20x86-0078D6)
+![UI: Python 3](https://img.shields.io/badge/UI-Python%203-3776AB)
+
+<img src="docs/screenshots/re2-bof.png" alt="PWNWARE re2 debugger stepping through a stack overflow scenario until EIP enters admin_shell" width="820">
+
+**PWNWARE** is a **COAL project**, **stack-based VM**, **x86 debugger**, and **assembly learning tool** in one: a 32-bit MASM + Irvine32 educational stack virtual machine and memory-safety debugger, paired with **pwnware**, a multi-pane x86 CPU & memory debugger with a browser-based web UI.
 
 More than a simulator, PWNWARE is an **exploit-learning lab** built around its `re2` mode. It compiles deliberately vulnerable C/C++ teaching targets into VM bytecode, then lets you step them line by line, watch registers and stack frames change, inspect heap chunk headers and aliasing, and toggle real mitigations (**NX**, **ASLR**, **CANARY**, **BOUNDS**) to see exactly what stops each exploit class.
 
@@ -219,6 +225,10 @@ docs/screenshots/         Live captures of re2 mode used in this README
 
 - The C/C++ files in `targets\` are deliberately vulnerable teaching examples meant to be executed only inside this VM/debugger, not compiled as native code.
 - Only run this project on machines and targets you own or are authorized to test.
+
+## Support the project
+
+If PWNWARE helps you learn x86 assembly, stack VMs, debugging, or exploitation, give the repository a star and share it with classmates or your security study group. Stars and forks help other students searching for a **COAL project**, **stack-based VM**, **debugger**, or **assembly learning tool** find it.
 
 ## License
 
